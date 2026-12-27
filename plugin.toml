@@ -1,0 +1,9 @@
+id = "mini-usage"
+name = "Mini Usage"
+icon = "cpu"
+run = ["python", "main.py"]
+notch = false
+description = "Tiny monochrome CPU and memory rings on the taskbar."
+version = "1.0.0"
+
+[taskbar]
